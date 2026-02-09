@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="manifest" href="manifest.json">
+    <title>Interactive Webtoon Game</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+        #game {
+            width: 90%;
+            height: 90%;
+            background: lightgrey;
+            border: 3px solid #333;
+        }
+    </style>
+</head>
+<body>
+    <div id="game">Welcome to the Interactive Webtoon Game!</div>
+    <script>
+        // Start of your JavaScript game logic
+        if ('serviceWorker' in navigator) {
+            navigator.serviceWorker.register('service-worker.js').then(function () {
+                console.log('Service Worker Registered');
+            });
+        }
+    </script>
+    <footer>
+        <p>Current Date and Time: 2026-02-09 20:00:06 UTC</p>
+    </footer>
+</body>
+</html>
